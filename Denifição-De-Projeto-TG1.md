@@ -1,0 +1,1 @@
+<img src="https://cdn.discordapp.com/attachments/820795354823786508/957029166560206899/Amarelo_Verde_e_Azul_Futurista_Processo_de_Organizacao_Linha_do_Tempo_Infografico.png">
