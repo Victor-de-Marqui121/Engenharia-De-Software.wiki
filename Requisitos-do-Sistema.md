@@ -33,8 +33,18 @@ Ordene a tabela pela prioridade do requisito.
 > 7. * Estruturar uma boa campanha de marketing para o recebimento do jogo `RNF` `NULL` `Baixo` `Alta` `Baixo`
 > 8. * SER UMA OBRA DE ARTE `RNF` `NULL` `Alta` `Alta` `Baixo`
 
-> Lista Do Kenn: COLOCA O IPSILON PQ N TENHO ELE NO TECLADO, PQ QUEBREI ELE NA PORRADA
+> Lista Do Kenny: 
 >
 
 > Lista Do Gui:
->
+> 1. * Escrever o enredo `RNF` `NULL` `Alto` `Alto` `Alto`
+> 2. * Projetar o design dos personagens é do ambiente `RNF` `Encrever Enredo` `Alta` `Alta` `Alta`
+> 3. * Criar uma trilha sonora `RNF` `Escrever Enredo, Design` `Médio` `Alta` `Médio`
+> 4. * Estruturar o sistema de equipamentos `RF` `Definir Enredo, Desing` `Alta` `Alta` `Alta`
+> 5. * Projetar o sistemas de intens de cura e de mana `RF` `Definir Enredo` `Alta` `Alta` `Alta`
+> 6. * Emplementar o sistema das ramificações da historia `RF` `Definir Enredo` `Médio` `Alta` `Alta`
+> 7. * Estruturar as diferente mecanicas de combate `RF` `Definir enredo` `Alta` `Alta` `Alta`
+> 8. * Garantir que o enredo seja cativante `RNF` `Defunir enredo` `Alta` `Alta` `Médio`
+> 9. * Fazer com que as batalhas contra os chefes sejam unicas `RNF` `Defunir enredo, Desing, Trilha sonora` `Alta` `Médio` `Médio`
+> 10. * pensar numa forma do jogo ter um alto indice de visualisações `RNF` `NULL` `Médio` `Alta` `Médio`
+
