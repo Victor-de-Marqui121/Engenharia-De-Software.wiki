@@ -32,3 +32,9 @@ Ordene a tabela pela prioridade do requisito.
 > 6. * Traçar as mecanicas de mudanças na história baseado na tomada de decisão do player `RF` `Definir Enredo, Jogabilidade` `Médio` `Alto` `Alto`
 > 7. * Estruturar uma boa campanha de marketing para o recebimento do jogo `RNF` `NULL` `Baixo` `Alta` `Baixo`
 > 8. * SER UMA OBRA DE ARTE `RNF` `NULL` `Alta` `Alta` `Baixo`
+
+> Lista Do Kenn: COLOCA O IPSILON PQ N TENHO ELE NO TECLADO, PQ QUEBREI ELE NA PORRADA
+>
+
+> Lista Do Gui:
+>
