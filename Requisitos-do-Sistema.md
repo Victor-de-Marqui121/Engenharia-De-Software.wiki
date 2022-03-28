@@ -322,4 +322,98 @@ Lista Do Gui:
 </table>
 
 
+***
+
+* 2/ 3
+<table>
+ <tr>
+  <th>Número do requisito</th>
+  <th>Descrição</th>
+  <th>Classificação</th>
+  <th>Dependências</th>
+  <th>Esforço</th>
+  <th>Relevância</th>
+  <th>Risco</th>
+ </tr>
+
+ <tr>
+  <td>1</td>
+  <td>Definir Enredo/ Desenvolve-lô de forma cativante</td>
+  <td>RNF</td>
+  <td>Jogabilidade, IdentidadeVisual, TrilhaSonora, MudançasHistória</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>2</td>
+  <td>Planejar Como a jogabilidade será codada (cura/mana/sistema de combate)</td>
+  <td>RF</td>
+  <td>DefinirEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>3</td>
+  <td>Programação Harmoniosa, bem estruturada e otimizada</td>
+  <td>RF</td>
+  <td>DefinirEnredo, Jogabilidade</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>4</td>
+  <td>Desenvolver uma identidade visual própria e única para o jogo (tendo em vista o enredo como base, traços visuais/ personalidades)</td>
+  <td>RNF</td>
+  <td>DefinirEnredo, TrilhaSonora</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>5</td>
+  <td>Desenvolver a trilha e ambientação Sonora</td>
+  <td>RNF</td>
+  <td>DefinirEnredo, IdentidadeVisual</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>6</td>
+  <td>Traçar as mecanicas de sistema das ramificações da historia</td>
+  <td>RF</td>
+  <td>Definir Enredo, Jogabilidade, IdentidadeVisual, TrilhaSonora</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>7</td>
+  <td>Estruturar uma boa campanha de marketing para o recebimento do jogo</td>
+  <td>RNF</td>
+  <td></td>
+  <td>Baixo</td>
+  <td>Alta</td>
+  <td>Baixo</td>
+ </tr>
+
+<tr>
+  <td>8</td>
+  <td>Possibilitar Teorias Pós Jogo (extendendo a vida útil por meio de teorização por parte dos fãs)</td>
+  <td>RNF</td>
+  <td>DeterminarEnredo, História, Jogabilidade</td>
+  <td>Baixo</td>
+  <td>Médio</td>
+  <td>Médio</td>
+ </tr>
+</table>
 
