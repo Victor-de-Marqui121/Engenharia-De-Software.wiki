@@ -359,7 +359,7 @@ Lista Do Gui:
  <tr>
   <td>3</td>
   <td>O Sistema deverá ser Programado de Forma Harmoniosa, bem estruturada e otimizada</td>
-  <td>RF</td>
+  <td>RNF</td>
   <td>DefinirEnredo, Jogabilidade</td>
   <td>Alto</td>
   <td>Alto</td>
