@@ -20,40 +20,306 @@ Ordene a tabela pela prioridade do requisito.
 
 > [**Layout de Formatação]:** _Número do requisito. Descrição `Classificação` `Dependências`  `Esforço`  `Relevância` `Risco`_
  
-1.
+1. Lista do Vitu
+<table>
+ <tr>
+  <th>Número do requisito</th>
+  <th>Descrição</th>
+  <th>Classificação</th>
+  <th>Dependências</th>
+  <th>Esforço</th>
+  <th>Relevância</th>
+  <th>Risco</th>
+ </tr>
 
-> Lista Do Vitu:
->
-> 1. * Definir Enredo `RNF` `NULL` `Alto` `Alto` `Alto`
-> 2. * Planejar Como a jogabilidade será codada `RF` `Definir Enredo` `Alto` `Alto` `Alto`
-> 3. * Programação Harmoniosa, bem estruturada e otimizada `RF` `Definir Enredo, Jogabilidade` `Alto` `Alto` `Alto`
-> 4. * Desenvolver uma identidade visual própria e única para o jogo `RNF` `Definir Enredo` `Médio` `Alta` `Médio`
-> 5. * Desenvolver a trilha e ambientação Sonora `RNF` `Definir Enredo` `NULL` `Médio` `Alta` `Médio`
-> 6. * Traçar as mecanicas de mudanças na história baseado na tomada de decisão do player `RF` `Definir Enredo, Jogabilidade` `Médio` `Alto` `Alto`
-> 7. * Estruturar uma boa campanha de marketing para o recebimento do jogo `RNF` `NULL` `Baixo` `Alta` `Baixo`
-> 8. * SER UMA OBRA DE ARTE `RNF` `NULL` `Alta` `Alta` `Baixo`
+ <tr>
+  <td>1</td>
+  <td>Definir Enredo</td>
+  <td>RNF</td>
+  <td>Jogabilidade, IdentidadeVisual, TrilhaSonora, MudançasHistória</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
 
-> Lista Do Kenny: 
->
-> 1. * Determinar Enredo `RNF` `NULL` `Alto` `Alto` `Alto`
-> 2. * Codificação dos personagens e dos cenários `RF` `Determinar Enredo` `Alto` `Alto` `Alto`
-> 3. * Design de personagens e cenários `RNF` `Determinar Enredo, codificação` `Alto` `Alto` `Alto`
-> 4. * Jogabilidade única `RF` `Determinar Enredo`, `Alto` `Alto` `Alto`  
-> 5. * Músicas e efeitos sonoros sincronizados com o enredo `RNF` `Definir Enredo` `Alto` `Alto` `Médio`
-> 6. * Mudanças de enredo de acordo com as escolhas do jogador `RF` `Determinar Enredo` `Médio` `Alto` `Médio`
-> 7. * Possibilitar teorias pós jogo `RNF` `Determinar Enredo` `Baixo` `Médio` `Médio`
-> 8. * Uma boa campanha de marketing `RNF` `NULL` `Baixo` `Alta` `Baixo`
-> 9. * O jogo poder interagir com a interface do computador `RF` `Determinar Enredo`, `Jogabilidade` `Alto` `Médio` `Alto`
+ <tr>
+  <td>2</td>
+  <td>Planejar Como a jogabilidade será codada</td>
+  <td>RF</td>
+  <td>DefinirEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
 
-> Lista Do Gui:
-> 1. * Escrever o enredo `RNF` `NULL` `Alto` `Alto` `Alto`
-> 2. * Projetar o design dos personagens e do ambiente `RNF` `Encrever Enredo` `Alta` `Alta` `Alta`
-> 3. * Criar uma trilha sonora `RNF` `Escrever Enredo, Design` `Médio` `Alta` `Médio`
-> 4. * Estruturar o sistema de equipamentos `RF` `Definir Enredo, Desing` `Alta` `Alta` `Alta`
-> 5. * Projetar o sistemas de intens de cura e de mana `RF` `Definir Enredo` `Alta` `Alta` `Alta`
-> 6. * Emplementar o sistema das ramificações da historia `RF` `Definir Enredo` `Médio` `Alta` `Alta`
-> 7. * Estruturar as diferente mecanicas de combate `RF` `Definir enredo` `Alta` `Alta` `Alta`
-> 8. * Garantir que o enredo seja cativante `RNF` `Defunir enredo` `Alta` `Alta` `Médio`
-> 9. * Fazer com que as batalhas contra os chefes sejam unicas `RNF` `Defunir enredo, Desing, Trilha sonora` `Alta` `Médio` `Médio`
-> 10. * pensar numa forma do jogo ter um alto indice de visualisações `RNF` `NULL` `Médio` `Alta` `Médio`
+ <tr>
+  <td>3</td>
+  <td>Programação Harmoniosa, bem estruturada e otimizada</td>
+  <td>RF</td>
+  <td>DefinirEnredo, Jogabilidade</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>4</td>
+  <td>Desenvolver uma identidade visual própria e única para o jogo</td>
+  <td>RNF</td>
+  <td>DefinirEnredo, TrilhaSonora</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>5</td>
+  <td>Desenvolver a trilha e ambientação Sonora</td>
+  <td>RNF</td>
+  <td>DefinirEnredo, IdentidadeVisual</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>6</td>
+  <td>Traçar as mecanicas de mudanças na história baseado na tomada de decisão do player</td>
+  <td>RF</td>
+  <td>Definir Enredo, Jogabilidade, IdentidadeVisual, TrilhaSonora</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>7</td>
+  <td>Estruturar uma boa campanha de marketing para o recebimento do jogo</td>
+  <td>RNF</td>
+  <td></td>
+  <td>Baixo</td>
+  <td>Alta</td>
+  <td>Baixo</td>
+ </tr>
+</table>
+
+
+Lista Do Kenny: 
+<table>
+ <tr>
+  <th>Número do requisito</th>
+  <th>Descrição</th>
+  <th>Classificação</th>
+  <th>Dependências</th>
+  <th>Esforço</th>
+  <th>Relevância</th>
+  <th>Risco</th>
+ </tr>
+
+ <tr>
+  <td>1</td>
+  <td>Determinar Enredo</td>
+  <td>RNF</td>
+  <td></td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>2</td>
+  <td>Codificação dos personagens e dos cenários</td>
+  <td>RF</td>
+  <td>DeterminarEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>3</td>
+  <td>Design de personagens e cenários</td>
+  <td>RNF</td>
+  <td>DeterminarEnredo, codificação</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>4</td>
+  <td>Jogabilidade única</td>
+  <td>RF</td>
+  <td>DeterminarEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>5</td>
+  <td>Músicas e efeitos sonoros sincronizados com o enredo</td>
+  <td>RNF</td>
+  <td>DefinirEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>6</td>
+  <td>Mudanças de enredo de acordo com as escolhas do jogador</td>
+  <td>RF</td>
+  <td>Determinar Enredo</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>7</td>
+  <td>Possibilitar teorias pós jogo</td>
+  <td>RNF</td>
+  <td>Determinar Enredo</td>
+  <td>Baixo</td>
+  <td>Médio</td>
+  <td>Médio</td>
+ </tr>
+
+<tr>
+  <td>8</td>
+  <td>Uma boa campanha de marketing</td>
+  <td>RNF</td>
+  <td>Determinar Enredo</td>
+  <td>Baixo</td>
+  <td>Alta</td>
+  <td>Baixo</td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>O jogo poder interagir com a interface do computador</td>
+  <td>RF</td>
+  <td>Determinar Enredo, Jogabilidade</td>
+  <td>Alto</td>
+  <td>Médio</td>
+  <td>Alto</td>
+ </tr>
+</table>
+
+
+Lista Do Gui:
+<table>
+ <tr>
+  <th>Número do requisito</th>
+  <th>Descrição</th>
+  <th>Classificação</th>
+  <th>Dependências</th>
+  <th>Esforço</th>
+  <th>Relevância</th>
+  <th>Risco</th>
+ </tr>
+
+ <tr>
+  <td>1</td>
+  <td>Escrever o enredo</td>
+  <td>RNF</td>
+  <td></td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>2</td>
+  <td>Projetar o design dos personagens e do ambiente</td>
+  <td>RNF</td>
+  <td>EncreverEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>3</td>
+  <td>Criar uma trilha sonora</td>
+  <td>RNF</td>
+  <td>Escrever Enredo, Design</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>4</td>
+  <td>Estruturar o sistema de equipamentos</td>
+  <td>RF</td>
+  <td>DefinirEnredo, Desing</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>5</td>
+  <td>Projetar o sistemas de intens de cura e de mana</td>
+  <td>RF</td>
+  <td>DefinirEnredo</td>
+  <td>Alto</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+
+ <tr>
+  <td>6</td>
+  <td>Emplementar o sistema das ramificações da historia</td>
+  <td>RF</td>
+  <td>DefinirEnredo</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Alto</td>
+ </tr>
+
+ <tr>
+  <td>7</td>
+  <td>Estruturar as diferente mecanicas de combate</td>
+  <td>RF</td>
+  <td>Definirenredo</td>
+  <td>Alta</td>
+  <td>Alta</td>
+  <td>Alta</td>
+ </tr>
+
+<tr>
+  <td>8</td>
+  <td>Garantir que o enredo seja cativante</td>
+  <td>RNF</td>
+  <td>Defunirenredo</td>
+  <td>Alta</td>
+  <td>Alta</td>
+  <td>Médio</td>
+ </tr>
+
+<tr>
+  <td>9</td>
+  <td>Fazer com que as batalhas contra os chefes sejam unicas</td>
+  <td>RF</td>
+  <td>Defunirenredo, Desing, Trilhasonora</td>
+  <td>Alto</td>
+  <td>Médio</td>
+  <td>Médio</td>
+ </tr>
+
+<tr>
+  <td>10</td>
+  <td>pensar numa forma do jogo ter um alto indice de visualisações</td>
+  <td>RnF</td>
+  <td>Defunirenredo, Desing, Trilhasonora</td>
+  <td>Médio</td>
+  <td>Alto</td>
+  <td>Médio</td>
+ </tr>
+</table>
+
+
 
