@@ -338,7 +338,7 @@ Lista Do Gui:
 
  <tr>
   <td>1</td>
-  <td>Definir Enredo/ Desenvolve-lô de forma cativante</td>
+  <td>A Equipe Define Enredo e o Desenvolve de forma cativante</td>
   <td>RNF</td>
   <td>Jogabilidade, IdentidadeVisual, TrilhaSonora, MudançasHistória</td>
   <td>Alto</td>
@@ -348,7 +348,7 @@ Lista Do Gui:
 
  <tr>
   <td>2</td>
-  <td>Planejar Como a jogabilidade será codada (cura/mana/sistema de combate)</td>
+  <td>A Equipe Planeja Como a jogabilidade será codada (cura, mana, sistema de combate, tipos de controle como joystick e teclado, interações com cenário e personagens, inventário, influência de itens nos status dos personagens, recompensas de combate, sistema de economia, upgrades, padrão de ataques dos NPCs, falas dos NPCs, alterações na história)</td>
   <td>RF</td>
   <td>DefinirEnredo</td>
   <td>Alto</td>
@@ -358,7 +358,7 @@ Lista Do Gui:
 
  <tr>
   <td>3</td>
-  <td>Programação Harmoniosa, bem estruturada e otimizada</td>
+  <td>O Sistema deverá ser Programado de Forma Harmoniosa, bem estruturada e otimizada</td>
   <td>RF</td>
   <td>DefinirEnredo, Jogabilidade</td>
   <td>Alto</td>
@@ -368,7 +368,7 @@ Lista Do Gui:
 
  <tr>
   <td>4</td>
-  <td>Desenvolver uma identidade visual própria e única para o jogo (tendo em vista o enredo como base, traços visuais/ personalidades)</td>
+  <td>A Equipe deve Desenvolver uma identidade visual própria e única para o jogo (tendo em vista o enredo como base, traços visuais/ personalidades)</td>
   <td>RNF</td>
   <td>DefinirEnredo, TrilhaSonora</td>
   <td>Médio</td>
@@ -378,7 +378,7 @@ Lista Do Gui:
 
  <tr>
   <td>5</td>
-  <td>Desenvolver a trilha e ambientação Sonora</td>
+  <td>A Equipe Desenvolverá a trilha e ambientação Sonora</td>
   <td>RNF</td>
   <td>DefinirEnredo, IdentidadeVisual</td>
   <td>Médio</td>
@@ -388,32 +388,13 @@ Lista Do Gui:
 
  <tr>
   <td>6</td>
-  <td>Traçar as mecanicas de sistema das ramificações da historia</td>
+  <td>O Sistema deve permitir com que o jogador faça suas próprias escolhas, que gerarão ramificações da historia base</td>
   <td>RF</td>
   <td>Definir Enredo, Jogabilidade, IdentidadeVisual, TrilhaSonora</td>
   <td>Médio</td>
   <td>Alto</td>
   <td>Alto</td>
- </tr>
+</tr>
 
- <tr>
-  <td>7</td>
-  <td>Estruturar uma boa campanha de marketing para o recebimento do jogo</td>
-  <td>RNF</td>
-  <td></td>
-  <td>Baixo</td>
-  <td>Alta</td>
-  <td>Baixo</td>
- </tr>
-
-<tr>
-  <td>8</td>
-  <td>Possibilitar Teorias Pós Jogo (extendendo a vida útil por meio de teorização por parte dos fãs)</td>
-  <td>RNF</td>
-  <td>DeterminarEnredo, História, Jogabilidade</td>
-  <td>Baixo</td>
-  <td>Médio</td>
-  <td>Médio</td>
- </tr>
 </table>
 
