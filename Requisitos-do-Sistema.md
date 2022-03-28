@@ -324,7 +324,7 @@ Lista Do Gui:
 
 ***
 
-* 2/ 3
+* 2/ 3 -> Junção Das Ideias Iniciais e Consolidação Dos requisitos
 <table>
  <tr>
   <th>Número do requisito</th>
