@@ -340,7 +340,7 @@ Lista Do Gui:
   <td>1</td>
   <td>A Equipe Define Enredo e o Desenvolve de forma cativante</td>
   <td>RNF</td>
-  <td>Jogabilidade, IdentidadeVisual, TrilhaSonora, MudançasHistória</td>
+  <td>2, 4, 5, 6</td>
   <td>Alto</td>
   <td>Alto</td>
   <td>Alto</td>
@@ -350,7 +350,7 @@ Lista Do Gui:
   <td>2</td>
   <td>A Equipe Planeja Como a jogabilidade será codada (cura, mana, sistema de combate, tipos de controle como joystick e teclado, interações com cenário e personagens, inventário, influência de itens nos status dos personagens, recompensas de combate, sistema de economia, upgrades, padrão de ataques dos NPCs, falas dos NPCs, alterações na história)</td>
   <td>RF</td>
-  <td>DefinirEnredo</td>
+  <td>1</td>
   <td>Alto</td>
   <td>Alto</td>
   <td>Alto</td>
@@ -360,7 +360,7 @@ Lista Do Gui:
   <td>3</td>
   <td>O Sistema deverá ser Programado de Forma Harmoniosa, bem estruturada e otimizada</td>
   <td>RNF</td>
-  <td>DefinirEnredo, Jogabilidade</td>
+  <td>1, 2</td>
   <td>Alto</td>
   <td>Alto</td>
   <td>Alto</td>
@@ -370,7 +370,7 @@ Lista Do Gui:
   <td>4</td>
   <td>A Equipe deve Desenvolver uma identidade visual própria e única para o jogo (tendo em vista o enredo como base, traços visuais/ personalidades)</td>
   <td>RNF</td>
-  <td>DefinirEnredo, TrilhaSonora</td>
+  <td>1, 5</td>
   <td>Médio</td>
   <td>Alto</td>
   <td>Médio</td>
@@ -380,7 +380,7 @@ Lista Do Gui:
   <td>5</td>
   <td>A Equipe Desenvolverá a trilha e ambientação Sonora</td>
   <td>RNF</td>
-  <td>DefinirEnredo, IdentidadeVisual</td>
+  <td>1, 4</td>
   <td>Médio</td>
   <td>Alto</td>
   <td>Médio</td>
@@ -390,7 +390,7 @@ Lista Do Gui:
   <td>6</td>
   <td>O Sistema deve permitir com que o jogador faça suas próprias escolhas, que gerarão ramificações da historia base</td>
   <td>RF</td>
-  <td>Definir Enredo, Jogabilidade, IdentidadeVisual, TrilhaSonora</td>
+  <td>1, 2, 4, 5</td>
   <td>Médio</td>
   <td>Alto</td>
   <td>Alto</td>
